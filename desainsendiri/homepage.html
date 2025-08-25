@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desain Web Pekerjaan Sesuai Bakat</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #f0e6d2; /* Beige background */
+    }
+    .header-bar {
+      background-color: #d9d1c4;
+      height: 50px;
+    }
+    .header-bar nav a {
+      color: #000;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      margin: 0 15px;
+      line-height: 50px;
+      display: inline-block;
+    }
+    .header-bar nav a:hover {
+      text-decoration: underline;
+    }
+    .hero-section {
+      background-color: #3ec8d7;
+      color: black;
+      padding: 30px 20px;
+    }
+    .hero-section h2 {
+      font-weight: 700;
+    }
+    .hero-images img {
+      max-width: 110px;
+      border-radius: 5px;
+      margin-left: 15px;
+      object-fit: cover;
+      height: 110px;
+      width: 110px;
+    }
+    .category-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding-left: 15px;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+    .card-custom {
+      border-radius: 10px;
+      background: white;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    .card-custom img {
+      width: 100%;
+      max-width: 120px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 5px;
+    }
+    .card-text {
+      font-size: 0.85rem;
+      color: #666;
+      margin: 0;
+    }
+    .learn-skill-section {
+      background-color: #3ec8d7;
+      color: black;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+    }
+    .learn-skill-section p {
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    .learn-skill-images img {
+      max-width: 130px;
+      margin: 0 15px;
+      border-radius: 8px;
+      height: 90px;
+      object-fit: cover;
+      background-color: #d9d1c4;
+    }
+    .learn-skill-captions {
+      color: #000;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    footer {
+      background-color: #008DDA;
+      color: #fff;
+      padding: 30px 15px;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #aad4f5;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    footer .footer-section {
+      margin-bottom: 20px;
+    }
+    footer .footer-contact i {
+      margin-right: 6px;
+    }
+    /* Responsive smaller images */
+    @media (max-width: 576px) {
+      .hero-images img {
+        max-width: 80px;
+        height: 80px;
+        margin-left: 10px;
+      }
+      .learn-skill-images img {
+        max-width: 90px;
+        height: 70px;
+        margin: 0 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top header nav bar -->
+  <div class="header-bar d-flex justify-content-center align-items-center">
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="network.html">Network</a>
+      <a href="course.html">Course</a>
+      <a href="#">Chat</a>
+      <a href="#">Profile</a>
+    </nav>
+  </div>
+
+  <!-- Hero section with text and images -->
+  <section class="hero-section d-flex flex-wrap align-items-center justify-content-between">
+    <div class="hero-text flex-grow-1">
+      <h2>Temukan Pekerjaan Sesuai Bakat mu</h2>
+      <p>Banyak hal di luar sana yang menunggu mu! Ayo Tunggu Apalagi??!!</p>
+    </div>
+    <div class="hero-images d-flex flex-wrap align-items-center">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/14e041fb-3222-4984-b552-54ffd8e67cb3.png" alt="Professional businessman in suit with laptop in modern office" onerror="this.style.display='none';" />
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9644ae67-e665-468b-ba69-d4e6be587f2a.png" alt="Young businessman using laptop on wooden desk in bright office" onerror="this.style.display='none';" />
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/40b69c85-97b0-438d-8184-a8f70a31e19d.png" alt="Confident business man wearing glasses in formal attire smiling" onerror="this.style.display='none';" />
+    </div>
+  </section>
+
+  <main class="container my-4">
+    <!-- Designer Section -->
+    <h3 class="category-title">Designer</h3>
+    <div class="row">
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/11b2365b-c2c7-409f-a1ae-eaec6b1a5aa4.png" alt="Illustration of UI Designer working on computer with chat bubble" onerror="this.style.display='none';" />
+          <p class="card-title">UI Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/64c1ab23-2f31-4926-9c67-0a1aded90b36.png" alt="Illustration of illustrator designer drawing on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/98b74e01-34be-43ab-aecd-2edd6a760de2.png" alt="Illustration of illustrator designer drawing on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/20b8fc66-0966-40db-8ced-fd76a7cade96.png" alt="Illustration of illustrator designer drawing on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/62482035-7f4e-47a4-a556-5ea56c52787f.png" alt="Illustration of illustrator designer drawing on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Web Development Section -->
+    <h3 class="category-title">Web Development</h3>
+    <div class="row">
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/54616d89-e779-44df-b201-89eb389def46.png" alt="Illustration of web development with computer screen and code" onerror="this.style.display='none';" />
+          <p class="card-title">Web Development</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/db184a0a-259a-4ce5-8981-83014f3f1c2d.png" alt="Illustration of web development with computer screen and code" onerror="this.style.display='none';" />
+          <p class="card-title">Web Development</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/39e69aa2-15a2-4187-a0c2-93e47833f7f4.png" alt="Illustration of web development with computer screen and code" onerror="this.style.display='none';" />
+          <p class="card-title">Web Development</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3af9f99e-d6bf-4e64-a787-abad11462744.png" alt="Illustration of web development with computer screen and code" onerror="this.style.display='none';" />
+          <p class="card-title">Web Development</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c78b6413-21a2-496c-8975-d259fb06f9c3.png" alt="Illustration of web development with computer screen and code" onerror="this.style.display='none';" />
+          <p class="card-title">Web Development</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Data Analist Section -->
+    <h3 class="category-title">Data Analist</h3>
+    <div class="row">
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7ce7462e-1910-4edb-903c-f9dd48f23ea9.png" alt="Illustration of data analyst analyzing charts on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">UI Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3864720b-56ce-4054-8837-f3ae5ab8c446.png" alt="Illustration of data analyst analyzing charts on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ff4cccdd-4f69-4c35-8848-62bed3310114.png" alt="Illustration of data analyst analyzing charts on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0e15cdbd-2921-4b9c-ba87-bcfda0555f43.png" alt="Illustration of data analyst analyzing charts on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="card-custom">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8c1f0632-3be1-4a56-81fb-ece0503f35f3.png" alt="Illustration of data analyst analyzing charts on laptop" onerror="this.style.display='none';" />
+          <p class="card-title">Illustrator Designer</p>
+          <p class="card-text">lorem ipsum</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Learn skill section -->
+  <section class="learn-skill-section">
+    <p>Dont have skill? Just learn it</p>
+    <div class="d-flex justify-content-center flex-wrap align-items-center learn-skill-images">
+      <figure class="mx-3 text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1aecc025-cb47-4ac9-890b-2874e0d3456a.png" alt="Close up of hands working on graphics tablet illustrating illustrator designer" onerror="this.style.display='none';" />
+        <figcaption class="learn-skill-captions">Illustrator Designer</figcaption>
+      </figure>
+      <figure class="mx-3 text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/39108f87-0965-47f4-8e95-81fb20c430c1.png" alt="Man analysing data charts on computer screen in modern office for data analyst" onerror="this.style.display='none';" />
+        <figcaption class="learn-skill-captions">Data Analyst</figcaption>
+      </figure>
+      <figure class="mx-3 text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/578645c8-1f4c-4f4d-acff-d6e3af2908d8.png" alt="Person typing on laptop with code editor for web development" onerror="this.style.display='none';" />
+        <figcaption class="learn-skill-captions">Web Development</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="container-fluid mt-5">
+    <div class="row text-start">
+      <div class="col-md-3 footer-section">
+        <p><strong>Tentang</strong></p>
+        <p>Kebijakan Komunitas</p>
+        <p>Privasi dan Ketentuan</p>
+        <p>Solusi Penjualan</p>
+        <p>Keamanan</p>
+      </div>
+      <div class="col-md-3 footer-section">
+        <p><strong>Aksesbilitas</strong></p>
+        <p>Karier</p>
+        <p>Opsi Iklan</p>
+        <p>Ponsel</p>
+      </div>
+      <div class="col-md-3 footer-section">
+        <p><strong>Talent</strong></p>
+        <p>Solusi Pemasaran</p>
+        <p>Opsi Periklanan</p>
+        <p>Usaha Kecil</p>
+      </div>
+      <div class="col-md-3 footer-section footer-contact">
+        <p><strong>FAQ</strong></p>
+        <p>Email: <a href="mailto:rafikaibr047@gmail.com">rafikaibr047@gmail.com</a></p>
+        <p>Phone: <a href="tel:+081906383979">081906383979</a></p>
+        <p>Address: Sumampir, Purwokerto Utara</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
